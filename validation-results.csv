@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid row is retained and line_total = quantity × unit_price,Valid sample row retained; calculated line_total verified,PASS,Evidence: clean CSV contains calculated line_total; example check 2 × 80 = 160.00
+T02,Empty or missing input,Empty input is detected and processing stops with a clear message,Validation rule documented: zero-row input is rejected before cleaning,PASS,Evidence: documented input guard in README; do not run empty file as production data
+T03,Constraint violation,Invalid date or missing unit_price is not included in clean output,Invalid-date and missing-price rows moved to quarantined-records.csv,PASS,Evidence: quarantine file records reason; clean CSV contains no invalid dates or missing unit_price

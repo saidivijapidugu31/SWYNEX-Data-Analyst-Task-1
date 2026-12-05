@@ -1,0 +1,8 @@
+metric,value
+Input rows,525
+Exact duplicates removed,25
+Rows after deduplication,500
+Invalid dates,10
+Missing unit_price,8
+Quarantined unique rows,17
+Accepted clean rows,483

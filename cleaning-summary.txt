@@ -1,0 +1,14 @@
+# Cleaning summary
+
+- Original rows: 525
+- Exact duplicate rows removed: 25 (kept first occurrence)
+- Rows after exact deduplication: 500
+- Invalid-date rows after deduplication: 10
+- Missing unit_price rows after deduplication: 8
+- Rows with both invalid date and missing unit_price: 1
+- Unique quarantined rows: 17
+- Accepted clean rows: 483
+
+Reconciliation: 483 accepted + 17 quarantined = 500 unique rows after deduplication.
+
+The source file is preserved unchanged in input/. Duplicate order IDs in this dataset correspond to exact repeated full rows; only exact full-row duplicates were removed. Distinct transactions must not be removed merely because amounts match.
